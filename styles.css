@@ -1,0 +1,28 @@
+.card{
+    display: flex;
+    margin: 0 auto;
+    width: 450px;
+    justify-content: space-around;
+    border-bottom: 6px solid yellowgreen;
+    border-left: 1px solid black;
+    border-top: 1px solid black;
+    border-right: 1px solid black;
+    border-radius: 5px;
+    background: lightcyan;
+    
+}
+
+.profile-pic{
+    margin: 20px;
+    width: 160px;
+    border: 1px solid blue;
+    border-radius: 3px;
+
+}
+
+.card-info{
+    text-align: center;
+    color: rgb(71, 54, 9);
+    padding-top: 35px;
+    padding-right: 10px;
+}
